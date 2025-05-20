@@ -1,1 +1,2 @@
-Welcome to the CountC wiki!
+[Техническое задание](https://github.com/Islym123/CountC/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D0%B5%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F)
+
