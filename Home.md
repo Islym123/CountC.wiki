@@ -8,7 +8,7 @@
 
 # Диаграмма вариантов использования
 
-![Диаграмма вариантов использования(CountC) drawio (2) drawio](https://github.com/user-attachments/assets/0c1d8bc0-181e-43ed-9796-9bb0a72346cd)
+![Диаграмма вариантов использования(CountC) drawio (1) drawio](https://github.com/user-attachments/assets/868503c7-63fb-4dc0-8e1d-21f997a0556e)
 
 ***
 
