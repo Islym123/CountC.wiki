@@ -17,11 +17,15 @@
 ![Диаграмма классов(CountC) drawio](https://github.com/user-attachments/assets/36b5a11c-6aed-4950-ba18-2e4aacee0570)
 
 ***
+
 # Диаграмма компонентов
 
 ![Диаграмма компонентов(CountC) drawio](https://github.com/user-attachments/assets/0d583d15-dac8-448d-b97b-c96de2baf31c)
 
+***
 
+# Диаграмма последовательности
 
+![image](https://github.com/user-attachments/assets/c326c3db-2805-490d-8d07-9effed9d16e7)
 
 
