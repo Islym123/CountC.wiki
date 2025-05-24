@@ -14,7 +14,7 @@
 
 # Диаграмма классов
 
-![Диаграмма классов(CountC) drawio](https://github.com/user-attachments/assets/36b5a11c-6aed-4950-ba18-2e4aacee0570)
+![image](https://github.com/user-attachments/assets/5739ad4e-3e95-400b-9117-06c8255558b0)
 
 ***
 
