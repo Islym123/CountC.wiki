@@ -14,8 +14,7 @@
 
 # Диаграмма классов
 
-![image](https://github.com/user-attachments/assets/5739ad4e-3e95-400b-9117-06c8255558b0)
-
+![Диаграмма классов(CountC) drawio](https://github.com/user-attachments/assets/9bd53df8-163c-4302-b50c-9daefe8cfda8)
 ***
 
 # Диаграмма компонентов
