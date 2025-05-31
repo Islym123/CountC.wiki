@@ -27,4 +27,6 @@
 
 ![image](https://github.com/user-attachments/assets/c326c3db-2805-490d-8d07-9effed9d16e7)
 
+***
 
+# [Ссылка на скачивание](https://drive.google.com/drive/folders/1IfXLnjumYDUpiUFqLpSjFER-wP2SgZdM?usp=sharing)
