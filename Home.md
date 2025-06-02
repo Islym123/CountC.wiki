@@ -30,3 +30,6 @@
 ***
 
 # [Ссылка на скачивание](https://drive.google.com/drive/folders/1IfXLnjumYDUpiUFqLpSjFER-wP2SgZdM?usp=sharing)
+
+![image](https://github.com/user-attachments/assets/2dbff2e0-78e9-438d-a839-a37a4ea20ee3)
+
