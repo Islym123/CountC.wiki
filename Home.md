@@ -31,5 +31,5 @@
 
 # [Ссылка на скачивание](https://drive.google.com/drive/folders/1IfXLnjumYDUpiUFqLpSjFER-wP2SgZdM?usp=sharing)
 
-![image](https://github.com/user-attachments/assets/5974c559-b791-451b-90d6-a5acf81fc366)
+![image](https://github.com/user-attachments/assets/686f2238-a236-4161-b657-35edcdeda237)
 
