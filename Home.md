@@ -10,6 +10,10 @@
 
 ***
 
+# [Интеграционное тестирование](https://github.com/Islym123/CountC/wiki/%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+
+***
+
 # Диаграмма вариантов использования
 
 ![image](https://github.com/user-attachments/assets/0285b464-d6b0-4cd0-8ec1-ad815966c967)
@@ -30,6 +34,10 @@
 # Диаграмма последовательности
 
 ![image](https://github.com/user-attachments/assets/c326c3db-2805-490d-8d07-9effed9d16e7)
+
+***
+
+# [Руководство пользователя](https://github.com/user-attachments/files/20622464/_.docx)
 
 ***
 
