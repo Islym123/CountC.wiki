@@ -41,10 +41,6 @@
 
 ***
 
-# [Ссылка на код приложения и Readme](https://github.com/Islym123/CountCey/tree/master)
-
-***
-
 # [Ссылка на скачивание приложения](https://drive.google.com/drive/folders/1IfXLnjumYDUpiUFqLpSjFER-wP2SgZdM?usp=sharing)
 
 ![image](https://github.com/user-attachments/assets/686f2238-a236-4161-b657-35edcdeda237)
